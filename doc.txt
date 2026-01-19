@@ -1,0 +1,7 @@
+echo "# project-M2-CS-2_fitnees" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Rafiul-goni-rayhan/project-M2-CS-2_fitnees.git
+git push -u origin main
